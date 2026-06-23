@@ -1,0 +1,12 @@
+.DS_Store
+*.app/
+build/
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.log
+*.tmp
+config.json
+*.key
+*.pem
+*.p12
